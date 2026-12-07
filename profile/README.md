@@ -60,7 +60,7 @@ Lpay(Lions Pay)는 **멋쟁이사자처럼 대학 을지대학교**에서 만든
 | 김성민 | PM · UX/UI Design · Frontend · QA | [@gromiit](https://github.com/gromiit) |
 | 김동현 | Backend · QA | [@Izac626](https://github.com/Izac626) |
 | 김민정 | Head of QA | [@hazel-mj](https://github.com/hazel-mj) |
-| 송원석 | QA (Order) | [@아이디](https://github.com/아이디) |
+| 송원석 | QA (Order) | [@mentomen](https://github.com/mentomen) |
 | 김민섭 | QA (POS) | [@MNPPI223](https://github.com/MNPPI223) |
 | 김동엽 | QA (Infra) | [@dongyuppen](https://github.com/dongyuppen) |
 | 임신영 | Branding Manager | [@shinyoungiihm](https://github.com/shinyoungiihm) |
