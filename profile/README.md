@@ -26,7 +26,7 @@ Lpay(Lions Pay)는 **멋쟁이사자처럼 대학 을지대학교**에서 만든
 ## ✨ Key Features
 
 - **QR 테이블 주문**: 앱 설치 없이 QR 코드만 찍으면 바로 주문
-- **간편결제 지원**: 토스, 카카오페이, 네이버페이, 카드결제
+- **간편결제 지원**: 토스페이, 카카오페이, 네이버페이, 카드결제
 - **주문 내역 확인**: 손님이 자신의 주문 상태를 직접 확인
 - **POS 주문 관리**: 운영자가 아이패드(POS기)에서 주문을 접수하고 관리
 
@@ -59,16 +59,16 @@ Lpay(Lions Pay)는 **멋쟁이사자처럼 대학 을지대학교**에서 만든
 |---|---|---|
 | 김성민 | PM · UX/UI Design · Frontend · QA | [@gromiit](https://github.com/gromiit) |
 | 김동현 | Backend · QA | [@Izac626](https://github.com/Izac626) |
-| 김민정 | Head of QA | [@아이디](https://github.com/아이디) |
+| 김민정 | Head of QA | [@hazel-mj](https://github.com/hazel-mj) |
 | 송원석 | QA (Order) | [@아이디](https://github.com/아이디) |
-| 김민섭 | QA (POS) | [@아이디](https://github.com/아이디) |
-| 김동엽 | QA (Infra) | [@아이디](https://github.com/아이디) |
-| 임신영 | Branding Manager | [@아이디](https://github.com/아이디) |
-| 변재은 | Marketer | [@아이디](https://github.com/아이디) |
+| 김민섭 | QA (POS) | [@MNPPI223](https://github.com/MNPPI223) |
+| 김동엽 | QA (Infra) | [@dongyuppen](https://github.com/dongyuppen) |
+| 임신영 | Branding Manager | [@shinyoungiihm](https://github.com/shinyoungiihm) |
+| 변재은 | Marketer | [@jaeeun42-jpg](https://github.com/jaeeun42-jpg) |
 
 ## 🤝 Contact
 
 Lpay에 대한 문의나 제안은 아래로 연락해주세요.
 
 - Instagram: [@likelion_eulji](https://www.instagram.com/likelion_eulji)
-- Email: you@email.com
+- Email: sungmin060618@gmail.com
