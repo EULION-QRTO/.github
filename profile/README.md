@@ -1,6 +1,5 @@
 <div align="center">
 
-<!-- 배너 이미지를 .github 저장소의 profile 폴더에 올린 뒤 아래 주석을 해제하세요 -->
 <!-- <img src="https://raw.githubusercontent.com/조직명/.github/main/profile/banner.png" width="100%" alt="Lpay banner" /> -->
 
 # 🦁 Lpay
